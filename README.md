@@ -2,8 +2,6 @@
 
 A visual EPUB editor in a single HTML file. Edit your book right on the page, or switch to the code. Works offline, nothing to install, and your books never leave your device.
 
-Inspired by the Book View that Sigil had up to version 0.9.14.
-
 ## Getting started
 
 1. Download `falz-epub-editor.html`.
